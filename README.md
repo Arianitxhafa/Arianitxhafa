@@ -1,36 +1,90 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Arianit Xhafa
-======================================================================================================================================
+# Arianit Xhafa
 
-Full-stack developer — web & mobile
------------------------------------
+**Full-stack developer, web and mobile** · Final-year CS&E student @ UMIB · 🥇 1st place, EDTH Prishtina 2026
 
-I'm a full-stack developer and final-year Computer Science & Engineering student at the University of Mitrovica "Isa Boletini" in Kosovo. I design and ship complete products on my own — from the database schema and API to a polished, accessible interface — using TypeScript, Next.js, React Native, Node.js and PostgreSQL.
+I build complete products on my own, from the database schema and API to the screen people tap on. Right now that means **TrimTime**, the booking app of a real barbershop in Mitrovica.
 
-My work includes Faturo, a multi-tenant invoicing SaaS; CareerPilot, a job-search tracker; Rentigo, a car rental platform; and TrimTime, the booking app of a real barbershop that I'm building solo. I care about security by default: checks on the server, Row Level Security and tested tenant isolation.
+📍 Mitrovica, Kosovo · 🎓 CSE @ UMIB · 💼 Open to internships and junior full-stack roles · Kosovo · EU · Remote
 
-In November 2026 my team won 1st place in the Cyber Defense track of the European Defense Tech Hackathon in Prishtina. I'm looking for an internship or junior developer role where I can contribute from day one and keep growing.
+**[🌐 Portfolio](https://arianitxhafa.vercel.app)** · **[💼 LinkedIn](https://www.linkedin.com/in/arianit-xhafa-910228408)** · **[📧 Email](mailto:arianitxhafa95@gmail.com)** · **[📄 CV](https://arianitxhafa.vercel.app/Arianit_Xhafa_CV.pdf)**
 
-* 🌍  I'm based in Mitrovica, Kosovo
-* 🖥️  See my portfolio at [Arianit Xhafa](http://arianitxhafa.vercel.app)
-* ✉️  You can contact me at [arianitxhafa95@gmail.com](mailto:arianitxhafa95@gmail.com)
-* 🚀  I'm currently working on [TrimTime — the booking app of Studio Burimi](http://github.com/Arianitxhafa/TrimTime)
-* 🧠  I'm currently learning Python
-* 👥  I'm looking to collaborate on Full-stack web & mobile apps, hackathon projects
-* 💬  Ask me about Open to internships and junior developer roles — remote or in Kosovo
+---
 
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" alt="C#" title="C#" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" alt="Java" title="Java" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://www.r-project.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/rlang-colored.svg" alt="rlang" title="rlang" width="36" height="36" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" alt="TypeScript" title="TypeScript" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored-dark.svg" alt="NextJs" title="NextJs" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a><a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" alt="Sass" title="Sass" width="36" height="36" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" alt="TailwindCSS" title="TailwindCSS" width="36" height="36" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" alt="Bootstrap" title="Bootstrap" width="36" height="36" /></a><a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" alt="Vite" title="Vite" width="36" height="36" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" alt="NodeJS" title="NodeJS" width="36" height="36" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored-dark.svg" alt="Express" title="Express" width="36" height="36" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36" /></a><a href="https://docs.nestjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nestjs-colored.svg" alt="NestJS" title="NestJS" width="36" height="36" /></a><a href="https://supabase.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" alt="Supabase" title="Supabase" width="36" height="36" /></a><a href="https://render.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/render-colored.svg" alt="Render" title="Render" width="36" height="36" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" alt="Figma" title="Figma" width="36" height="36" /></a><a href="https://wordpress.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/wordpress-colored.svg" alt="Wordpress" title="Wordpress" width="36" height="36" /></a>
-</p>
+## About
 
-### Socials
+Final-year **Computer Science & Engineering** student at the **University of Mitrovica "Isa Boletini" (UMIB)**, Kosovo.
 
-<p align="left"> <a href="https://www.github.com/Arianitxhafa" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.linkedin.com/in/arianit-xhafa-910228408" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a> <a href="https://www.facebook.com/Arianit Xhafa" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" alt="Facebook" title="Facebook" /> </picture> </a></p>
-### Badges
+I have shipped a multi-tenant invoicing SaaS, a job-search tracker and a car rental platform written without frameworks, each one solo and end-to-end. I care about the details that make software trustworthy: checks on the server, Row Level Security, money in integer cents and tests that prove one customer can never see another's data.
 
-<b>My GitHub Stats</b>
+> 🥇 **1st place, Cyber Defense track** at the **[European Defense Tech Hackathon, Prishtina 2026](https://umib.net/studentet-e-uibm-fitojne-vendin-e-pare-ne-edth-prishtina-2026/)**, with a team of UMIB students.
 
-<a href="http://www.github.com/Arianitxhafa"><img src="https://github-readme-stats.vercel.app/api?username=Arianitxhafa&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="Arianitxhafa's GitHub stats" /></a>
+---
 
-<a href="http://www.github.com/Arianitxhafa"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Arianitxhafa&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+## 🛠 Tech Stack
 
+**Languages** · ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
+**Frontend & mobile** · ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![three.js](https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+
+**Backend & data** · ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-1C1C1C?style=flat-square&logo=supabase&logoColor=3ECF8E) ![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-1C1C1C?style=flat-square&logo=drizzle&logoColor=C5F74F) ![Auth.js](https://img.shields.io/badge/Auth.js-7C3AED?style=flat-square&logo=auth0&logoColor=white) ![Neon](https://img.shields.io/badge/Neon-0B0B0B?style=flat-square&logoColor=00E599)
+
+**Tools & workflow** · ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
+
+---
+
+## 🚀 Featured Work
+
+### [TrimTime](https://github.com/Arianitxhafa/TrimTime) · Mobile app for Studio Burimi, solo · 2026 – present
+
+Booking app for a barbershop in Mitrovica, built for the shop and its clients. Clients book their barber on a live slot calendar, get reminders, order products and rate their visit; staff see the day at a glance, a client CRM and analytics. Double bookings are blocked in the database, and Gemini helpers book in plain words and suggest a style from a selfie. *In development.*
+
+`React Native` `Expo` `TypeScript` `Supabase` `Edge Functions` `Gemini API`
+
+<details><summary>📸 Screens</summary><br><img src="assets/shots/trimtime.jpg" width="560" alt="TrimTime app screens"></details>
+
+### [Faturo](https://faturo-two.vercel.app) · Multi-tenant SaaS · 2026
+
+Invoicing for freelancers and small businesses: teams with Owner, Admin and Member roles enforced on the server, subscription billing, public invoice links with view tracking, PDF and CSV export. Totals are kept in integer cents, and tenant isolation is covered by end-to-end tests. [Live](https://faturo-two.vercel.app) · [Code](https://github.com/Arianitxhafa/faturo)
+
+`Next.js 16` `TypeScript` `Neon Postgres` `Drizzle ORM` `Auth.js` `Tailwind`
+
+<details><summary>📸 Screens</summary><br><img src="assets/shots/faturo.jpg" width="560" alt="Faturo dashboard"></details>
+
+### [CareerPilot](https://career-pilot-weld-six.vercel.app) · Web app · 2026
+
+A job-search tracker that does the boring parts: import a job from a link through an SSRF-guarded server route, rank every job against your CV with a unit-tested matcher, and plan on a kanban board and a calendar with .ics export. Installable as an app. [Live](https://career-pilot-weld-six.vercel.app) · [Code](https://github.com/Arianitxhafa/career-pilot)
+
+`Next.js 16` `TypeScript` `Supabase` `Tailwind` `PWA`
+
+<details><summary>📸 Screens</summary><br><img src="assets/shots/careerpilot.jpg" width="560" alt="CareerPilot dashboard"></details>
+
+### [Rentigo](https://rentigo-rose.vercel.app) · Full-stack web app · 2026
+
+Car rental platform built without frameworks: a hand-written JSON API on Node's HTTP module, scrypt-hashed accounts with HttpOnly sessions, race-free bookings and an admin dashboard, in Albanian and English. [Live](https://rentigo-rose.vercel.app) · [Code](https://github.com/Arianitxhafa/Rentigo)
+
+`Node.js` `PostgreSQL` `JavaScript` `HTML` `CSS` `Vercel`
+
+<details><summary>📸 Screens</summary><br><img src="assets/shots/rentigo.jpg" width="560" alt="Rentigo home page"></details>
+
+### Smaller things
+
+- **[Portfolio](https://arianitxhafa.vercel.app)** · 2026 — Hand-built site with an interactive 3D lanyard card in three.js and GSAP. [Code](https://github.com/Arianitxhafa/Arianitxhafa.github.io)
+
+---
+
+## 📜 Awards & Certifications
+
+| Award or certification | Issuer | Year |
+| --- | --- | --- |
+| 🥇 **1st place, Cyber Defense track** — European Defense Tech Hackathon Prishtina | EDTH | 2026 |
+| JunctionX Regional Hackathon (participant) | ITP Prizren | 2026 |
+| IMSC 2026 student conference | UMIB | 2026 |
+| Future Skills & AI, Leadership | Coca-Cola HBC × ICK | 2025 |
+| Java Programming | Cacttus Education | 2024 |
+| Web Design: HTML, CSS, WordPress, Photoshop | Diakonie | 2024 |
+
+---
+
+## 🌍 Languages
+
+🇦🇱 **Albanian** (native) · 🇬🇧 **English** (B2) · 🇫🇷 **French** (A1)
