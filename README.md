@@ -1,6 +1,6 @@
 # Arianit Xhafa
 
-**Full-stack developer, web and mobile** · Final-year CS&E student @ UMIB · 🥇 1st place, EDTH Prishtina 2026
+**Full-stack developer, web and mobile** · Final-year CS&E student @ UMIB · 🥇 2× 1st place in 2026: EDTH Prishtina and BlockJump OIC
 
 I build complete products on my own, from the database schema and API to the screen people tap on. Right now that means **TrimTime**, the booking app of a real barbershop in Mitrovica.
 
@@ -17,6 +17,8 @@ Final-year **Computer Science & Engineering** student at the **University of Mit
 I have shipped a multi-tenant invoicing SaaS, a job-search tracker and a car rental platform written without frameworks, each one solo and end-to-end. I care about the details that make software trustworthy: checks on the server, Row Level Security, money in integer cents and tests that prove one customer can never see another's data.
 
 > 🥇 **1st place, Cyber Defense track** at the **[European Defense Tech Hackathon, Prishtina 2026](https://umib.net/studentet-e-uibm-fitojne-vendin-e-pare-ne-edth-prishtina-2026/)**, with a team of UMIB students.
+>
+> 🥇 **1st place, Compellio challenge** at **BlockJump Open Innovation Challenges 2026** with **[Diplomark](https://diplomark.onrender.com)**, diplomas anyone can verify on the blockchain with one scan.
 
 ---
 
@@ -66,6 +68,12 @@ Car rental platform built without frameworks: a hand-written JSON API on Node's 
 
 <details><summary>📸 Screens</summary><br><img src="assets/shots/rentigo.jpg" width="560" alt="Rentigo home page"></details>
 
+### [Diplomark](https://diplomark.onrender.com) · 🥇 1st place, BlockJump OIC 2026 · team of 4
+
+Fake diplomas are a real problem in Kosovo. With Diplomark a school issues a certificate that is recorded on the blockchain (Etherlink, through the Compellio Registry API); anyone scans its QR code and the browser checks the PDF against the chain, so a single changed byte is caught. Revoked certificates show as revoked, and employers check many diplomas at once from an Excel file. I proposed the idea and built the backend core: the Registry client with a write queue and chain read-back after every write, login with sessions and roles, the certificates and issuers API on Postgres, and the demo seed. [Live](https://diplomark.onrender.com) · [Code](https://github.com/VocaDev/blockjump-oic-2026)
+
+`Next.js` `TypeScript` `PostgreSQL` `Etherlink` `Compellio Registry` `Docker`
+
 ### Smaller things
 
 - **[Portfolio](https://arianitxhafa.vercel.app)** · 2026 — Hand-built site with an interactive 3D lanyard card in three.js and GSAP. [Code](https://github.com/Arianitxhafa/Arianitxhafa.github.io)
@@ -76,6 +84,7 @@ Car rental platform built without frameworks: a hand-written JSON API on Node's 
 
 | Award or certification | Issuer | Year |
 | --- | --- | --- |
+| 🥇 **1st place, Compellio challenge** — BlockJump Open Innovation Challenges | BlockJump Kosovo × Kutia | 2026 |
 | 🥇 **1st place, Cyber Defense track** — European Defense Tech Hackathon Prishtina | EDTH | 2026 |
 | JunctionX Regional Hackathon (participant) | ITP Prizren | 2026 |
 | IMSC 2026 student conference | UMIB | 2026 |
