@@ -36,6 +36,20 @@ I have shipped a multi-tenant invoicing SaaS, a job-search tracker and a car ren
 
 ## 🚀 Featured Work
 
+### [Diplomark](https://diplomark.onrender.com) · 🥇 1st place, BlockJump OIC 2026 · team BlockChainers (4)
+
+Fake diplomas are a real problem in Kosovo. With Diplomark a school issues a certificate that is recorded on the blockchain (Etherlink, through the Compellio Registry API); anyone scans its QR code and the browser checks the PDF against the chain, so a single changed byte is caught. Revoked certificates show as revoked, and employers check many diplomas at once from an Excel file. I proposed the idea and built the backend core: the Registry client with a write queue and chain read-back after every write, login with sessions and roles, the certificates and issuers API on Postgres, and the demo seed. [Live](https://diplomark.onrender.com) · [Code](https://github.com/VocaDev/blockjump-oic-2026)
+
+`Next.js` `TypeScript` `PostgreSQL` `Etherlink` `Compellio Registry` `Docker`
+
+### [Rentigo](https://rentigo-rose.vercel.app) · Full-stack web app · 2026
+
+Car rental platform built without frameworks: a hand-written JSON API on Node's HTTP module, scrypt-hashed accounts with HttpOnly sessions, race-free bookings and an admin dashboard, in Albanian and English. [Live](https://rentigo-rose.vercel.app) · [Code](https://github.com/Arianitxhafa/Rentigo)
+
+`Node.js` `PostgreSQL` `JavaScript` `HTML` `CSS` `Vercel`
+
+<details><summary>📸 Screens</summary><br><img src="assets/shots/rentigo.jpg" width="560" alt="Rentigo home page"></details>
+
 ### [TrimTime](https://github.com/Arianitxhafa/TrimTime) · Mobile app for Studio Burimi, solo · 2026 – present
 
 Booking app for a barbershop in Mitrovica, built for the shop and its clients. Clients book their barber on a live slot calendar, get reminders, order products and rate their visit; staff see the day at a glance, a client CRM and analytics. Double bookings are blocked in the database, and Gemini helpers book in plain words and suggest a style from a selfie. *In development.*
@@ -59,20 +73,6 @@ A job-search tracker that does the boring parts: import a job from a link throug
 `Next.js 16` `TypeScript` `Supabase` `Tailwind` `PWA`
 
 <details><summary>📸 Screens</summary><br><img src="assets/shots/careerpilot.jpg" width="560" alt="CareerPilot dashboard"></details>
-
-### [Rentigo](https://rentigo-rose.vercel.app) · Full-stack web app · 2026
-
-Car rental platform built without frameworks: a hand-written JSON API on Node's HTTP module, scrypt-hashed accounts with HttpOnly sessions, race-free bookings and an admin dashboard, in Albanian and English. [Live](https://rentigo-rose.vercel.app) · [Code](https://github.com/Arianitxhafa/Rentigo)
-
-`Node.js` `PostgreSQL` `JavaScript` `HTML` `CSS` `Vercel`
-
-<details><summary>📸 Screens</summary><br><img src="assets/shots/rentigo.jpg" width="560" alt="Rentigo home page"></details>
-
-### [Diplomark](https://diplomark.onrender.com) · 🥇 1st place, BlockJump OIC 2026 · team BlockChainers (4)
-
-Fake diplomas are a real problem in Kosovo. With Diplomark a school issues a certificate that is recorded on the blockchain (Etherlink, through the Compellio Registry API); anyone scans its QR code and the browser checks the PDF against the chain, so a single changed byte is caught. Revoked certificates show as revoked, and employers check many diplomas at once from an Excel file. I proposed the idea and built the backend core: the Registry client with a write queue and chain read-back after every write, login with sessions and roles, the certificates and issuers API on Postgres, and the demo seed. [Live](https://diplomark.onrender.com) · [Code](https://github.com/VocaDev/blockjump-oic-2026)
-
-`Next.js` `TypeScript` `PostgreSQL` `Etherlink` `Compellio Registry` `Docker`
 
 ### Smaller things
 
