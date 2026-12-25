@@ -42,6 +42,8 @@ Fake diplomas are a real problem in Kosovo. With Diplomark a school issues a cer
 
 `Next.js` `TypeScript` `PostgreSQL` `Etherlink` `Compellio Registry` `Docker`
 
+<details><summary>📸 Screens</summary><br><img src="assets/shots/diplomark.jpg" width="560" alt="Diplomark home page"><br><br><img src="assets/shots/diplomark-check.jpg" width="560" alt="Diplomark check page showing a valid certificate that matches the chain"></details>
+
 ### [Rentigo](https://rentigo-rose.vercel.app) · Full-stack web app · 2026
 
 Car rental platform built without frameworks: a hand-written JSON API on Node's HTTP module, scrypt-hashed accounts with HttpOnly sessions, race-free bookings and an admin dashboard, in Albanian and English. [Live](https://rentigo-rose.vercel.app) · [Code](https://github.com/Arianitxhafa/Rentigo)
@@ -52,7 +54,7 @@ Car rental platform built without frameworks: a hand-written JSON API on Node's 
 
 ### [Studio Burimi](https://github.com/Arianitxhafa/studio-burimi) · Mobile app, solo · 2026 – present
 
-Booking app for a barbershop in Mitrovica, built for the shop and its clients. Clients book their barber on a live slot calendar, get reminders, order products and rate their visit; staff see the day at a glance, a client CRM and analytics. Double bookings are blocked in the database, and Gemini helpers book in plain words and suggest a style from a selfie. *In development.*
+Booking app for a barbershop in Mitrovica, built for the shop and its clients. Clients book their barber on a live slot calendar, get reminders, order products and rate their visit; staff see the day at a glance, a client CRM and analytics. Double bookings are blocked in the database, and Gemini helpers book in plain words and suggest a style from a selfie. *In development.* [Code](https://github.com/Arianitxhafa/studio-burimi)
 
 `React Native` `Expo` `TypeScript` `Supabase` `Edge Functions` `Gemini API`
 
@@ -76,7 +78,7 @@ A job-search tracker that does the boring parts: import a job from a link throug
 
 ### Smaller things
 
-- **[Portfolio](https://arianitxhafa.vercel.app)** · 2026 — Hand-built site with an interactive 3D lanyard card in three.js and GSAP. [Code](https://github.com/Arianitxhafa/Arianitxhafa.github.io)
+- **[Portfolio](https://arianitxhafa.vercel.app)** · 2026 — Hand-built site with an interactive 3D lanyard card in three.js. [Code](https://github.com/Arianitxhafa/Arianitxhafa.github.io)
 
 ---
 
