@@ -50,13 +50,13 @@ Car rental platform built without frameworks: a hand-written JSON API on Node's 
 
 <details><summary>📸 Screens</summary><br><img src="assets/shots/rentigo.jpg" width="560" alt="Rentigo home page"></details>
 
-### [Studio Burimi](https://github.com/Arianitxhafa/TrimTime) · Mobile app, solo · 2026 – present
+### [Studio Burimi](https://github.com/Arianitxhafa/studio-burimi) · Mobile app, solo · 2026 – present
 
 Booking app for a barbershop in Mitrovica, built for the shop and its clients. Clients book their barber on a live slot calendar, get reminders, order products and rate their visit; staff see the day at a glance, a client CRM and analytics. Double bookings are blocked in the database, and Gemini helpers book in plain words and suggest a style from a selfie. *In development.*
 
 `React Native` `Expo` `TypeScript` `Supabase` `Edge Functions` `Gemini API`
 
-<details><summary>📸 Screens</summary><br><img src="assets/shots/trimtime.jpg" width="560" alt="Studio Burimi app screens"></details>
+<details><summary>📸 Screens</summary><br><img src="assets/shots/studio-burimi.jpg" width="560" alt="Studio Burimi app screens"></details>
 
 ### [Faturo](https://faturo-two.vercel.app) · Multi-tenant SaaS · 2026
 
